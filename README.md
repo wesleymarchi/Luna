@@ -1,26 +1,36 @@
 # Luna
 
-Gatinha branca de olhos azuis com nove animações em 57 quadros transparentes.
+**Projeto de Wesley Marchi** · 9 animações · 57 quadros transparentes
 
-![Luna em movimento](previas/Luna.gif)
+Luna é uma gatinha branca de olhos azuis inspirada no gato preto Nox. Ela pisca, acena, corre e salta. Quando erra o bote, dá uma cambalhota e volta a sentar com as orelhas baixas.
 
-[Vídeo](previas/Luna.mp4) · [Quadros por movimento](previas/Movimentos.png) · [PNG completo](Luna-previa.png) · [Retrato](Luna-retrato.png)
+| Descanso | Corrida | Salto | Cambalhota |
+| :---: | :---: | :---: | :---: |
+| ![Luna piscando](previas/idle.gif) | ![Luna correndo](previas/running-right.gif) | ![Luna saltando](previas/jumping.gif) | ![Luna rolando](previas/failed.gif) |
 
-## Estrutura
+[Assistir à sequência completa](previas/Luna.gif) · [Abrir vídeo](previas/Luna.mp4) · [Ver retrato](Luna-retrato.png) · [Explorar os quadros](previas/Movimentos.png)
 
-| Arquivo ou pasta | Conteúdo |
-| --- | --- |
-| `frames/` | Quadros editáveis de 192 × 208 pixels, numerados a partir de 00 |
-| `arte/` | Tiras originais que serviram de referência |
-| `previas/` | GIFs, vídeo e painel dos movimentos |
-| `gerar.py` | Montagem do PNG, GIFs e MP4 |
-| `test_luna.py` | Testes dos quadros, das células vazias e da reprodução em ciclo |
+## Como as animações são organizadas
 
-O PNG tem oito colunas e nove linhas. As linhas correspondem a descanso, corrida à direita, corrida à esquerda, aceno, salto, cambalhota, espera, trabalho e revisão. Esta versão ainda não inclui as 16 direções do olhar.
+A [folha de sprites](Luna-previa.png) mede 1536 × 1872 pixels. Cada linha contém até oito quadros de 192 × 208 pixels. A leitura começa à esquerda e as células restantes são transparentes. Esta versão ainda não inclui as 16 direções do olhar.
 
-## Executar
+| Linha | Pasta | Movimento | Quadros |
+| ---: | --- | --- | ---: |
+| 0 | [idle](frames/idle/) | Piscar em repouso | 6 |
+| 1 | [running-right](frames/running-right/) | Correr para a direita | 8 |
+| 2 | [running-left](frames/running-left/) | Correr para a esquerda | 8 |
+| 3 | [waving](frames/waving/) | Acenar com a pata | 4 |
+| 4 | [jumping](frames/jumping/) | Saltar e aterrissar | 5 |
+| 5 | [failed](frames/failed/) | Errar o bote e rolar | 8 |
+| 6 | [waiting](frames/waiting/) | Esperar com as patas erguidas | 6 |
+| 7 | [running](frames/running/) | Trabalhar com as patas | 6 |
+| 8 | [review](frames/review/) | Examinar algo de perto | 6 |
 
-Use Python 3.12. Na raiz do repositório, crie um ambiente virtual. No PowerShell, execute
+## Gerar e testar as prévias
+
+As instruções abaixo destinam-se à manutenção autorizada do projeto. Use Python 3.12 na raiz do repositório.
+
+### Windows com PowerShell
 
 ```powershell
 python -m venv .venv
@@ -29,10 +39,21 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m unittest -v
 ```
 
-No Linux ou macOS, use `python3` para criar o ambiente e `.venv/bin/python` nos comandos seguintes.
+### Linux e macOS
 
-Para mudar uma pose, edite o PNG correspondente em `frames/` mantendo nome, dimensões e transparência. Execute o gerador e os testes novamente. O painel estático e `Movimentos.gif` registram a primeira versão. O gerador atualiza `Luna.gif`, o vídeo, os GIFs individuais, a sequência de salto e o PNG completo.
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python gerar.py
+.venv/bin/python -m unittest -v
+```
 
-## Privacidade
+O [gerador](gerar.py) lê os PNGs de [frames](frames/), monta a folha de sprites e atualiza os GIFs individuais, a sequência de salto, o GIF completo e o MP4 em [previas](previas/). A reprodução no Pets depende do aplicativo.
 
-O projeto funciona localmente sem credenciais. Antes de publicar, confira os arquivos com `git ls-files` e a autoria com `git log --format=fuller`. Ao clonar, configure uma identidade local de autoria se quiser preservar seu e-mail pessoal. As configurações locais do Git não acompanham o clone.
+As tiras em [arte](arte/) servem de referência. Para alterar uma pose, edite o quadro correspondente mantendo o nome, o tamanho e a transparência. Execute o gerador e os [testes](test_luna.py) novamente. O painel estático e o arquivo `Movimentos.gif` registram a primeira versão.
+
+## Autoria e direitos
+
+Projeto de **Wesley Marchi**, com ilustrações geradas com auxílio de IA.
+
+© 2026 Wesley Marchi. **Todos os direitos reservados.** Consulte o [LICENSE](LICENSE) para conhecer as condições de uso do código, da documentação e da arte.
