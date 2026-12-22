@@ -1,0 +1,23 @@
+# Só incluir os arquivos do projeto. Revise novas exceções antes do commit.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/gerar.py
+!/test_luna.py
+!/Luna-previa.png
+!/Luna-retrato.png
+!/arte/
+!/arte/*.png
+!/frames/
+!/frames/*/
+!/frames/*/[0-9][0-9].png
+!/previas/
+!/previas/*.gif
+!/previas/Luna.mp4
+!/previas/Movimentos.png
+.env*
+*.pem
+*.key
+*.log
