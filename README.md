@@ -4,7 +4,7 @@
   <img src="previas/Luna.gif" width="192" height="208" alt="Luna em movimento">
 </p>
 
-<p align="center"><strong>Um projeto de Wesley Marchi</strong><br>9 animações · 57 quadros · pelagem branca e olhos azuis</p>
+<p align="center">9 animações · 57 quadros · pelagem branca e olhos azuis</p>
 
 Luna é uma gatinha branca de olhos azuis inspirada no gato preto Nox. Ela pisca, acena, corre e salta. Quando erra o bote, dá uma cambalhota e volta a sentar com as orelhas baixas.
 
