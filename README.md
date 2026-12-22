@@ -8,6 +8,8 @@
 
 Luna é uma gatinha branca de olhos azuis inspirada no gato preto Nox. Ela pisca, acena, corre e salta. Quando erra o bote, dá uma cambalhota e volta a sentar com as orelhas baixas.
 
+[Guia de edição, geração e testes](DOCUMENTACAO.md) · [Condições de uso](LICENSE)
+
 ## Comece aqui
 
 Escolha onde quer usar Luna. Para adicionar o pet, basta ter o PNG correspondente e acesso ao recurso Pets. Python só é necessário para editar e gerar os arquivos.
@@ -97,7 +99,7 @@ A [folha de sprites](Luna-previa.png) mede 1536 × 1872 pixels. Cada linha cont�
 
 ## Gerar e testar as prévias
 
-As instruções abaixo destinam-se à manutenção autorizada do projeto. Use Python 3.12 na raiz do repositório.
+Para modificar a Luna e gerar os arquivos, execute os comandos na raiz do repositório. O fluxo foi testado com Python 3.14.11.
 
 ### Windows com PowerShell
 
@@ -123,8 +125,17 @@ As tiras em [arte](arte/) servem de referência. Para alterar uma pose, edite o 
 
 </details>
 
-## Autoria e direitos
+## Autoria e condições de uso
 
-Projeto de **Wesley Marchi**, com ilustrações geradas com auxílio de IA.
+© 2026 **Wesley Marchi**. As ilustrações foram geradas com auxílio de IA.
 
-© 2026 Wesley Marchi. **Todos os direitos reservados.** Consulte o [LICENSE](LICENSE) para conhecer as condições de uso do código, da documentação e da arte.
+Você pode usar, copiar, modificar e compartilhar a Luna **apenas para fins não comerciais**. A [licença](LICENSE) abrange o código, a documentação, as ilustrações, os quadros de animação, as imagens, os GIFs e os vídeos.
+
+- **Uso privado.** Se você usa a Luna sem publicá-la, exibi-la em público ou distribuí-la, pode dispensar o crédito.
+- **Publicação, exibição pública ou distribuição.** Dê crédito legível a **Wesley Marchi** como criador do projeto Luna, mesmo que use apenas parte do material ou uma versão modificada. Coloque o crédito em um local fácil de encontrar, como a descrição da publicação ou o README. O link é recomendado.
+- **Redistribuição de arquivos.** Mantenha o aviso de direitos autorais, inclua a [licença](LICENSE) e indique se você modificou os arquivos.
+- **Uso comercial proibido.** Mesmo com crédito, você não pode vender os arquivos, incluir a Luna em produtos ou serviços pagos nem usá-la em publicidade ou conteúdo monetizado.
+
+### Exemplo de crédito
+
+> Luna — projeto de [Wesley Marchi](https://github.com/wesleymarchi/Luna)
